@@ -1,0 +1,30 @@
+/* Past events: the Dec 1 postcard with a photo carousel in place of its single photo. */
+.club .past-events{background:var(--paper);padding-top:65px;padding-bottom:65px}
+.club #past .postcard-carousel{max-width:1040px;margin-top:20px}
+.club #past .event-postcard{flex:0 1 1040px;max-width:1040px}
+.club #past .event-postcard:hover{transform:none;box-shadow:3px 5px 8px #775e3922}
+/* Bigger art column. */
+.club #past .postcard-inner{grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);grid-template-rows:auto auto 1fr}
+.club #past .postcard-art{grid-column:2;grid-row:1/4;align-self:center;max-width:none;width:100%;padding:16px 16px 0}
+.club #past .postcard-art .past-slides{aspect-ratio:3/2;transform:rotate(1.5deg);background:#2a1a10;box-shadow:1px 3px 8px #765f3333}
+.past-track{list-style:none;margin:0;padding:0;display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-inline:contain}
+.past-track::-webkit-scrollbar{display:none}
+.past-track:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.past-slide{flex:0 0 100%;height:100%;scroll-snap-align:start}
+.past-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.club #past .postcard-art .postcard-stamp{top:0;right:0;z-index:3}
+.club #past .postcard-art .postcard-heart{bottom:48px;right:4px;z-index:3}
+.past-controls{display:flex;gap:16px;justify-content:center;align-items:center;margin-top:14px;font:12px 'DM Sans',sans-serif;color:var(--ink)}
+.past-controls button{display:grid;place-items:center;padding:0;border:1px solid currentColor;background:var(--paper);color:var(--ink);width:39px;height:39px;border-radius:50%;cursor:pointer}
+.past-controls button:disabled{opacity:.35;cursor:default}
+.past-controls button svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){.past-track{scroll-behavior:auto}}
+@media(max-width:900px){
+ .club .past-events{padding-top:50px;padding-bottom:50px}
+ .club #past .postcard-inner{display:flex!important;flex-direction:column;gap:14px;padding-bottom:30px!important}
+ .club #past .postcard-details,.club #past .postcard-details dl{display:block!important}
+ .club #past .postcard-details dl>div+div{margin-top:12px}
+ .club #past .postcard-art{order:3;padding:12px 6px 0;margin-top:6px}
+ .club #past .postcard-art .postcard-stamp{top:-2px;right:-4px}
+ .club #past .postcard-art .postcard-heart{bottom:44px;right:-2px}
+}
