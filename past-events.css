@@ -67,3 +67,13 @@
 /* Keep the event metadata full-width below its date imprint. */
 .memory-event-heading{display:block;width:100%;max-width:100%}.memory-event-heading>.memory-date-rect{margin:0 0 10px -4px}.memory-event-copy{padding-top:0}.memory-event-copy .memory-event-meta{max-width:none}
 @media(max-width:600px){.memory-event-heading>.memory-date-rect{width:155px;height:49px;margin:0 0 10px -3px}.memory-event-copy .memory-event-meta{max-width:none}}
+
+/* Scale the collage as a bounded composition, like the hero illustration. */
+.memory-collage{width:100%;max-width:600px;height:auto;aspect-ratio:600 / 430;margin-inline:auto;container-type:inline-size}
+.collage-print{width:48%;padding:1.5cqw 1.5cqw 4.2cqw}
+.collage-print img,.collage-print-two img,.collage-print-three img{width:100%;height:auto;aspect-ratio:2048 / 1365;object-fit:contain}
+.collage-print-one{left:1%;top:15%}.collage-print-two{right:0;top:2%}.collage-print-three{left:21%;top:39%;width:56%}
+@media(max-width:600px){.memory-collage{max-width:390px}}
+/* Match the upcoming-events section heading at every breakpoint. */
+.club #past .memory-heading h2{font-size:clamp(38px,4vw,54px);line-height:1.07}
+@media(max-width:750px){.club #past .memory-heading h2{font-size:38px}}
