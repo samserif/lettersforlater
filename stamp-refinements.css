@@ -2,3 +2,8 @@
 @media(max-width:1000px) and (min-width:751px){.contact-postmarks{width:128px;flex-basis:128px}.contact-action{gap:20px}}
 @media(max-width:750px){.contact-action{flex-wrap:wrap;align-items:center;gap:20px 24px}.contact-postmarks{width:145px;flex-basis:145px;justify-self:end}.club footer .social-link,.club footer .footer-email{width:auto;align-self:center;justify-content:center;text-align:center;gap:10px}}
 @media(max-width:380px){.contact-postmarks{width:130px;flex-basis:130px}}
+/* True elliptical rings for the future-delivery postmark. */
+.club .paper-step .postal-mark-3{border-radius:50%;outline:none}
+.club .paper-step .postal-mark-3:after{content:'';position:absolute;inset:-5px;border:1px solid currentColor;border-radius:50%;pointer-events:none}
+
+.club .paper-step .postal-mark-3 strong{white-space:nowrap}
