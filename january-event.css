@@ -6,3 +6,11 @@
  .club .luma-checkout--modal iframe{display:block!important;width:100%!important;height:100%!important;margin:0!important;border:0!important}
  .club .luma-checkout--close-btn{position:absolute!important;top:max(8px,env(safe-area-inset-top))!important;right:max(8px,env(safe-area-inset-right))!important;z-index:2!important;width:40px!important;height:40px!important;display:grid!important;place-items:center!important}
 }
+
+/* Bring both postcard CTAs halfway closer to the location copy. */
+.club #events .postcard-details dl{min-height:0}
+.club #events .postcard-details{gap:36.5px}
+@media(max-width:750px){
+ .club #events .postcard-details{gap:20px}
+ .club #events .postcard-soon .postcard-details{gap:24px}
+}
