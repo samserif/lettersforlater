@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/survey",
+      "destination": "https://tally.so/r/dbPK5o",
+      "permanent": false
+    }
+  ]
+}
